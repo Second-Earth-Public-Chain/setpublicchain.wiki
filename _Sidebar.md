@@ -4,41 +4,41 @@
 
 ### Install and build
 
-[Installing SETChain](https://https://github.com/Second-Earth/setchain/wiki/Build-SET)
+[Installing SETChain](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/Build-SET)
 
 ### Usage
 
-[Private Network](https://github.com/Second-Earth/setchain/wiki/Private-Network)
+[Private Network](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/Private-Network)
 
-[Main Network](https://github.com/Second-Earth/setchain/wiki/Main-Network)
+[Main Network](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/Main-Network)
 
-[Test Network](https://github.com/Second-Earth/setchain/wiki/Test-Network)
+[Test Network](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/Test-Network)
 
 ### Interface Documentation
 
-[Command Line Options](https://github.com/Second-Earth/setchain/wiki/Command-Line-Options)
+[Command Line Options](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/Command-Line-Options)
 
-[JSON-RPC](https://github.com/Second-Earth/setchain/wiki/JSON-RPC)
+[JSON-RPC](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/JSON-RPC)
 
-[Transaction payload structure](https://github.com/Second-Earth/setchain/wiki/Transaction%20payload%20structure)
+[Transaction payload structure](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/Transaction%20payload%20structure)
 
-[gas-consumption](https://github.com/Second-Earth/setchain/wiki/gas-Consumption%20Figures)
+[gas-consumption](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/gas-Consumption%20Figures)
 
-[SETChain consensus introduction](https://github.com/Second-Earth/setchain/wiki/setchain%20Consensus%20Introduction)
+[SETChain consensus introduction](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/setchain%20Consensus%20Introduction)
 
-[solidity API](https://github.com/Second-Earth/setchain/wiki/solidity-API)
+[solidity API](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/solidity-API)
 
 ### P2P Network
 
-[RLPx encrypted communication protocol](https://github.com/Second-Earth/setchain/wiki/RLPx%20Encrypted%20Transmission%20Protocol)
+[RLPx encrypted communication protocol](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/RLPx%20Encrypted%20Transmission%20Protocol)
 
-[Node Discovery Protocol](https://github.com/Second-Earth/setchain/wiki/Node%20Discovery%20Protocol)
+[Node Discovery Protocol](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/Node%20Discovery%20Protocol)
 
 ### Other Documents
 
-[How to build a private network](https://github.com/Second-Earth/setchain/wiki/How%20to%20build%20up%20setchain%20private%20network)
+[How to build a private network](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/How%20to%20build%20up%20setchain%20private%20network)
 
-[Detailed Explanation of Genesis File Configuration](https://github.com/Second-Earth/setchain/wiki/genesis.json%20description)
+[Detailed Explanation of Genesis File Configuration](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/genesis.json%20description)
 
 
 

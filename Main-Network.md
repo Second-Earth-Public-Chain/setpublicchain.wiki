@@ -22,7 +22,7 @@ Supported operating systems:
 
 1: Download the public chain source code to `$GOPATH/src/github.com/setchain`:
 
-`git clone https://github.com/Second-Earth/setchain`
+`git clone https://github.com/Second-Earth-Public-Chain/setpublicchain`
 
 2: Enter the project root directory
 

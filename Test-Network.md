@@ -24,7 +24,7 @@ Currently supports the following operating systems:
 
 To download all of the code in `$GOPATH/src/github.com/setchain`:
 
-`git clone https://github.com/Second-Earth/setchain`
+`git clone https://github.com/Second-Earth-Public-Chain/setpublicchain`
 
 Enter the project directory
 

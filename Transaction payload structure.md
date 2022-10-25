@@ -333,7 +333,7 @@ nil //Filling this field does not affect the transaction result
 
 ## Module: dpos
 
-[setchain consensus introduction](#https://github.com/Second-Earth/setchain/wiki/setchain%20Consensus%20Introduction)
+[setchain consensus introduction](#https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/setchain%20Consensus%20Introduction)
 
 Features:
 
@@ -587,7 +587,7 @@ payload:
 bytes contract method name, method parameters
 ```
 
-[solidity modification items](#https://github.com/Second-Earth/setchain/wiki/solidity-API)
+[solidity modification items](#https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/solidity-API)
 
 
 

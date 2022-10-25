@@ -15,7 +15,7 @@ your platform.
 Clone the repository to a directory of your choosing:
 
 ```shell
-git clone https://github.com/Second-Earth/setchain
+git clone https://github.com/Second-Earth-Public-Chain/setpublicchain
 ```
 
 Building `set` requires the Go compiler:
@@ -46,7 +46,7 @@ TBD
 Clone the repository to a directory of your choosing:
 
 ```shell
-git clone https://github.com/Second-Earth/setchain
+git clone https://github.com/Second-Earth-Public-Chain/setpublicchain
 ```
 
 Install latest distribution of [Go](https://golang.org/) if you don't have it already.

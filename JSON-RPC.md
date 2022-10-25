@@ -1831,7 +1831,7 @@ None
 
 - `Object` - A blockchain config object.
 
-See [chain config](https://github.com/Second-Earth/setchain/wiki/genesis.json%20description)
+See [chain config](https://github.com/Second-Earth-Public-Chain/setpublicchain/wiki/genesis.json%20description)
 
 ##### Example
 
